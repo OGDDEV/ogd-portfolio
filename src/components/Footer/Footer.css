@@ -1,0 +1,131 @@
+/* Footer layout: a closing contact message followed by useful navigation. */
+.footer {
+	display: grid;
+	grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+	column-gap: 80px;
+	row-gap: 64px;
+	padding-top: 72px;
+	padding-bottom: 28px;
+	border-top: 1px solid var(--line);
+}
+
+.footer-intro,
+.footer-links,
+.footer-bottom {
+	min-width: 0;
+}
+
+.footer-intro h2 {
+	margin-bottom: 18px;
+	font-size: clamp(2rem, 3.5vw, 3.4rem);
+	text-align: left;
+}
+
+.footer-intro > p:not(.eyebrow) {
+	max-width: 390px;
+	margin-bottom: 28px;
+	color: var(--muted);
+	font-size: var(--body-size);
+	line-height: var(--body-leading);
+}
+
+.footer-email {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	color: var(--green);
+	font-size: 15px;
+	font-weight: 700;
+}
+
+.footer-email span {
+	font-size: 20px;
+}
+
+.footer-links {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 30px;
+	align-items: start;
+}
+
+.footer-column {
+	display: grid;
+	align-content: start;
+	justify-items: start;
+	gap: 11px;
+	min-width: 0;
+	font-size: 13px;
+}
+
+.footer-column .eyebrow {
+	margin-bottom: 5px;
+}
+
+.footer-column a,
+.footer-details p:not(.eyebrow) {
+	color: var(--muted);
+}
+
+.footer-column a:hover {
+	color: var(--green);
+}
+
+.footer-details p {
+	margin: 0;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.footer-details .status-dot {
+	margin-right: 6px;
+}
+
+.footer-bottom {
+	grid-column: 1 / -1;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	padding-top: 22px;
+	color: var(--muted);
+	border-top: 1px solid var(--line);
+	font-size: 10px;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+}
+
+.footer-bottom a:hover {
+	color: var(--green);
+}
+
+@media (max-width: 900px) {
+	.footer {
+		grid-template-columns: 1fr;
+		gap: 45px;
+	}
+
+	.footer-links {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 760px) {
+	.footer {
+		padding-top: 56px;
+	}
+
+	.footer-links {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		row-gap: 35px;
+	}
+
+	.footer-details {
+		grid-column: 1 / -1;
+	}
+
+	.footer-bottom {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}

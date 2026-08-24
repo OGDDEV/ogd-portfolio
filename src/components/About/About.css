@@ -1,0 +1,16 @@
+.about-heading {
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 48px;
+}
+
+.about-heading > h2 {
+  margin-left: 0;
+  text-align: left;
+}
+
+@media (max-width: 760px) {
+  .about-heading {
+    gap: 0;
+  }
+}

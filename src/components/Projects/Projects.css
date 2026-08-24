@@ -1,0 +1,24 @@
+.project-card {
+  min-height: 400px;
+}
+
+.project-media {
+  min-height: 400px;
+  max-height: 400px;
+}
+
+.project-media img,
+.project-media .asset-fallback {
+  height: 400px;
+  min-height: 400px;
+}
+
+@media (max-width: 760px) {
+  .project-media,
+  .project-media img,
+  .project-media .asset-fallback {
+    height: 250px;
+    min-height: 250px;
+    max-height: 250px;
+  }
+}
